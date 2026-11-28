@@ -1,48 +1,74 @@
 # Hi, I'm Michael Obademi 👋
 
-**Principal Backend, Cloud Security & Web3 Payments Engineer**  
-* Lead Architect at [Paystrater](https://paystrater.com) | scratch-to-production Systems Architect*
+## 🎼 Principal Engineer, AI Orchestration & Agentic Systems
 
-I design and build zero-vulnerability cloud backends, self-custodial smart account payment infrastructure, and Model Context Protocol (MCP) servers enabling AI agents to execute financial transactions safely.
+**Architect of [Paystrater](https://paystrater.com)**, a non-custodial stablecoin payments platform where people, merchants, developers **and autonomous AI agents** all get paid and pay.
 
----
-
-### 🏛️ Engineering Pillars
-
-- ⚡ **Backend & Distributed Systems:** High-concurrency Node.js/TypeScript microservices, Cloud Spanner database design, and high-throughput sliding-window rate limiting on Redis.
-- ☁️ **Hardened Cloud Infrastructure:** Zero-trust serverless deployments on Google Cloud Platform (Cloud Run, Cloud Tasks, Cloud Armor, Memorystore, Cloud Storage).
-- 🛡️ **Zero-Trust Security & Cryptography:** Envelope encryption using Cloud KMS, ECDH (Elliptic-Curve Diffie-Hellman) request/response payload signing, AES-256-GCM, and multi-stage Google Distroless container builds with read-only root filesystems.
-- 🤖 **Agentic AI Infrastructure:** Production MCP (Model Context Protocol) servers built with TypeScript SDK over Streamable HTTP and SSE, featuring OAuth PKCE authentication for AI payment intent execution.
-- 💳 **Self-Custodial Payment Rails:** ERC-4337 and EIP-7702 Account Abstraction, sponsored gas/fee abstraction, merchant QR systems, and automated reconciliation engines.
+I don't just write code. **I orchestrate.** I design the architecture, set the standards, and direct teams of AI agents working in parallel to ship it: services, specs, migrations, docs, SDKs, dashboards and mobile, across the whole stack at once. I also build the other side of the equation: the infrastructure that lets **AI agents sign in, hold their own wallets, pay, subscribe, schedule payouts and settle on-chain, in production, on their own**, while the human owner stays in control of every limit.
 
 ---
 
-### 🚀 Key Projects & Architectures
+### 🤖 How I ship: orchestrated AI engineering
 
-#### 💳 [Paystrater](https://paystrater.com) — Non-Custodial Smart Wallet & Payment Platform
-* **Role:** Lead Architect
-* **Scale:** Available on iOS & Google Play
-* **Architecture:** Built on hardened GCP Cloud Run containers, Cloud Spanner, and ECDH payload encryption. Features gasless transaction relayers, contact/username resolution, and instant fiat settlement.
-
-#### 🤖 Agentic MCP Payment Server
-* **Architecture:** Model Context Protocol server allowing LLM agents to construct and stream self-custodial payment intents safely using OAuth 2.0 PKCE and Server-Sent Events (SSE).
+- 🧭 **Architecture and taste, encoded.** I write the engineering standards (a detailed style guide, API spec rules, parity requirements) that every agent reads before it touches code, so a fleet of agents builds like one disciplined team.
+- 🔀 **Parallel workstreams, one coordinator.** Each feature, fix or migration runs as its own agent workstream, with a coordinator that routes work, tracks state and hands off between them.
+- ✅ **Verified, not vibed.** Agents work against contracts: OpenAPI specs, parity tests that fail if a route is missing, schema checks, and human approval on anything irreversible.
+- ⚡ **Whole-platform velocity.** A Node.js/TypeScript to Go migration, a public developer platform, an agentic payments server, merchant checkout, subscriptions, internal tooling, web and mobile, orchestrated in parallel.
 
 ---
 
-### 🛠️ Core Technology Stack
+### 🧠 Autonomous agent payments: the flagship product
 
-| Category | Technologies |
-| **Languages** | TypeScript, JavaScript, Go, SQL |
-| **Backend & APIs** | Node.js, Express.js, REST, Webhooks, SSE, Streamable HTTP |
-| **Cloud & DevOps** | Google Cloud Platform (Cloud Run, Spanner, KMS, Armor, Storage, Tasks), Docker (Google Distroless), CI/CD |
-| **Database & Cache** | Google Cloud Spanner, PostgreSQL, Redis / Memorystore |
-| **Security & Crypto** | GCP Cloud KMS, ECDH Key Exchange, AES-256-GCM, OAuth 2.0 PKCE, Envelope Encryption |
-| **Web3 & Payments** | ERC-4337, EIP-7702, Solana (SPL Tokens), Viem, ZeroDev, Alchemy SDK, On/Off-Ramps
+**A production MCP server that turns any MCP-capable AI agent into a fully fledged payments operator.**
+
+- 🔐 **A full OAuth 2.1 authorization server, built from scratch for agents.** PKCE (S256), Client ID Metadata Documents and dynamic client registration, short-lived EdDSA access tokens and rotating refresh tokens. Any agent can connect; no agent gets more than it was given.
+- 📲 **Human-in-the-loop sign-in that feels like magic.** The owner approves an agent by scanning a QR code or tapping a push notification in the Paystrater app, bound to the browser that started it. Or the agent gets **its own dedicated wallet** with an emailed code.
+- 💸 **Agents with real spending power.** Send money, pay payment requests, approve and cancel subscriptions, read balances and transaction history, and build **payout lists that agents run on a schedule**, all as MCP tools.
+- 🛡️ **Spend guards an agent can't talk its way past.** Every money tool runs through the owner's rules. Inside the limits it executes instantly. Outside them it pauses and waits for the owner's approval in the app or by emailed code.
+- ♾️ **Standing approvals.** Owners pre-authorise trusted payees and recurring spend, so agents run on their own without asking every time, and never a cent beyond the rule.
+- 📚 **Self-documenting for machines.** A built-in guide and machine-readable tool schemas, so a new agent learns the whole platform on its first call.
+
+**Autonomy for the agent. Control for the human. Settlement on-chain.** That's the bar, and it's live.
 
 ---
 
-###  📫 Connect with Me
+### 💳 And the platform underneath it
+
+- **Go, end to end.** I led the move of Paystrater's backend from Node.js/TypeScript to Go service by service, matching every route, check and edge case of the original.
+- **Developer platform.** A public developer API with OpenAPI specs, generated API docs, webhooks, sandbox environments provisioned on demand, and React and React Native checkout SDKs.
+- **Merchant checkout and subscriptions.** Hosted checkout, recurring subscriptions with plan changes and cancellation, and MRR and revenue metrics for merchants.
+- **Money movement.** Transfers, swaps, cashback, on-ramp and off-ramp payouts, and crypto refunds, across EVM chains (Ethereum, Base, Arbitrum and more) and Solana.
+- **Smart wallets.** EIP-7702 smart accounts with sponsored gas, called through the raw JSON-RPC API rather than an SDK.
+- **Internal control.** An admin service and dashboard for operations: transaction volume, registered accounts and app visits, with backfill jobs for historical numbers.
+- **Frontend and mobile.** The web dashboard and the iOS and Android app, alongside the backend.
+
+---
+
+### 🛡️ Architecture principles
+
+- **Security first.** ECDH (P-256) key exchange with HKDF and AES-256-GCM request and response encryption, Cloud KMS envelope encryption, session verification with device checks and 2FA, Cloud Armor rate limiting, and distroless containers.
+- **Explicit over clever.** Constructor injection wired in one composition root, narrow interfaces where they are used, typed DTOs and validation rules, and tests that pin behaviour.
+- **Data that holds up.** Cloud Spanner schema design, backfills and migrations, and Cloud Tasks for retries and scheduled work.
+
+---
+
+### 🛠️ Stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Go, TypeScript, JavaScript, SQL |
+| **AI orchestration** | Multi-agent coding workflows, Claude Code, agent rules and style guides, MCP |
+| **Agentic products** | MCP servers (Streamable HTTP and SSE), OAuth 2.1 for agents, agent wallets, spend guards, standing approvals |
+| **Backend** | chi, REST, webhooks, OpenAPI |
+| **Cloud** | Cloud Run, Cloud Spanner, Firebase, Cloud Tasks, Cloud Storage, Cloud KMS, Cloud Armor, Memorystore (Redis) |
+| **Security** | OAuth 2.1 and PKCE, ECDH, AES-256-GCM, envelope encryption, JWT (EdDSA) |
+| **Web3** | EIP-7702, ERC-4337, Alchemy, Viem, Solana (SPL tokens), stablecoins, on and off ramps |
+| **Frontend and mobile** | React, React Native (Expo) |
+
+---
+
+### 📫 Connect
 
 - **Email:** obademimichael@gmail.com
 - **LinkedIn:** [Michael Obademi](https://www.linkedin.com/in/michael-obademi-a83b191b4)
-- **Twitter / X:** [@obas_mike](https://x.com/obas_mike)
+- **X:** [@obas_mike](https://x.com/obas_mike)
