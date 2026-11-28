@@ -6,11 +6,23 @@
 
 I don't just write code. **I orchestrate.** I design the architecture, set the standards, and direct teams of AI agents working in parallel to ship it: services, specs, migrations, docs, SDKs, dashboards and mobile, across the whole stack at once. I also build the other side of the equation: the infrastructure that lets **AI agents sign in, hold their own wallets, pay, subscribe, schedule payouts and settle on-chain, in production, on their own**, while the human owner stays in control of every limit.
 
+> **One pursuit: engineering excellence.** Not hype, not shortcuts, not "good enough". Every system I design, every line I write and every agent I direct answers to a single standard: is this the best it can be?
+
+---
+
+### ✍️ Hand-written first, then handed to agents
+
+Before a single agent touched Paystrater, **I wrote the entire platform by hand**: enterprise-grade, production payments infrastructure covering auth, transfers, swaps, ramps, KYC, cashback, referrals, merchant tools and developer APIs, every route, check and edge case typed out myself.
+
+That codebase is now **how I give my thinking to AI agents.** No prompt can carry real engineering judgement. A real, hand-built, battle-tested system can. Every agent learns from my code, not from a guess: the same logic, the same order, the same edge cases, ported line for line into new services and new languages. I pair it with a detailed engineering style guide I wrote from the same experience, so agents don't just copy what I built, they **build the way I think**.
+
+**I don't just prompt agents. I hand them my own engineering.** That's the edge.
+
 ---
 
 ### 🤖 How I ship: orchestrated AI engineering
 
-- 🧭 **Architecture and taste, encoded.** I write the engineering standards (a detailed style guide, API spec rules, parity requirements) that every agent reads before it touches code, so a fleet of agents builds like one disciplined team.
+- 🧭 **Standards every agent reads first.** My style guide, API spec rules and parity requirements load before any agent touches code, so a fleet of agents builds like one disciplined team.
 - 🔀 **Parallel workstreams, one coordinator.** Each feature, fix or migration runs as its own agent workstream, with a coordinator that routes work, tracks state and hands off between them.
 - ✅ **Verified, not vibed.** Agents work against contracts: OpenAPI specs, parity tests that fail if a route is missing, schema checks, and human approval on anything irreversible.
 - ⚡ **Whole-platform velocity.** A Node.js/TypeScript to Go migration, a public developer platform, an agentic payments server, merchant checkout, subscriptions, internal tooling, web and mobile, orchestrated in parallel.
@@ -69,6 +81,5 @@ I don't just write code. **I orchestrate.** I design the architecture, set the s
 
 ### 📫 Connect
 
-- **Email:** obademimichael@gmail.com
 - **LinkedIn:** [Michael Obademi](https://www.linkedin.com/in/michael-obademi-a83b191b4)
 - **X:** [@obas_mike](https://x.com/obas_mike)
