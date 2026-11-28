@@ -2,7 +2,7 @@
 
 ## 🎼 Principal Engineer, AI Orchestration & Agentic Systems
 
-**Architect of [Paystrater](https://paystrater.com)**, a non-custodial stablecoin payments platform where people, merchants, developers **and autonomous AI agents** all get paid and pay.
+**Architect of [Paystrater](https://paystrater.com)**, a non-custodial web3 payments platform where people, merchants, developers **and autonomous AI agents** all get paid and pay.
 
 I don't just write code. **I orchestrate.** I design the architecture, set the standards, and direct teams of AI agents working in parallel to ship it: services, specs, migrations, docs, SDKs, dashboards and mobile, across the whole stack at once. I also build the other side of the equation: the infrastructure that lets **AI agents sign in, hold their own wallets, pay, subscribe, schedule payouts and settle on-chain, in production, on their own**, while the human owner stays in control of every limit.
 
